@@ -1,0 +1,22 @@
+{
+  "name": "align27",
+  "type": "module",
+  "devDependencies": {
+    "@wdio/allure-reporter": "^9.29.1",
+    "@wdio/appium-service": "^9.29.1",
+    "@wdio/cli": "^9.29.1",
+    "@wdio/local-runner": "^9.29.1",
+    "@wdio/mocha-framework": "^9.29.1",
+    "appium-uiautomator2-driver": "^8.1.0",
+    "wdio-json-html-reporter": "^1.5.14",
+    "wdio-wait-for": "^3.1.1"
+  },
+  "scripts": {
+    "wdio": "wdio run ./wdio.conf.js",
+    "login": "wdio run ./wdio.conf.js --spec ./test/specs/Login.js",
+    "discover": "wdio run ./wdio.conf.js --spec ./test/specs/Discover_Flow.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
